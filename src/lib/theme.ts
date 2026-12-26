@@ -6,7 +6,7 @@ const STORAGE_KEY = 'meridien-site-theme'
 const listeners = new Set<() => void>()
 
 function currentTheme(): Theme {
-  if (typeof document === 'undefined') return 'dark'
+  if (typeof document === 'undefined') return 'light'
   return document.documentElement.classList.contains('dark') ? 'dark' : 'light'
 }
 
@@ -31,7 +31,7 @@ function subscribe(listener: () => void) {
 }
 
 export function useTheme() {
-  const theme = useSyncExternalStore(subscribe, currentTheme, () => 'dark' as Theme)
+  const theme = useSyncExternalStore(subscribe, currentTheme, () => 'light' as Theme)
   return {
     theme,
     toggle: () => setTheme(theme === 'dark' ? 'light' : 'dark'),

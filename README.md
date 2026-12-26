@@ -9,7 +9,8 @@ It lives in its own repository so the desktop application build stays untouched.
 ## What is here
 
 - Arabic RTL homepage using the same palette, Tajawal and Cairo typography,
-  brand mark, and terminology as the desktop app, with a light/dark theme toggle.
+  brand mark, and terminology as the desktop app, with light mode as the default
+  and a persisted light/dark theme toggle.
 - An isolated recreation of the app's **New Order** form in the light theme.
   Pressing **«ابدأ المحاكاة»**, any step card, or **«إنشاء الطلب»** starts a short
   simulated flow: customer selection, address and fixed delivery fee,

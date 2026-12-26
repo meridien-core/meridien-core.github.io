@@ -7,7 +7,7 @@
       name="description"
       content="ميريديان كور — برنامج مجاني بيشتغل على جهازك من غير نت لإدارة المنتجات والمخزون والعملاء والطلبات والشحن."
     />
-    <meta name="theme-color" content="#0c0d0f" />
+    <meta name="theme-color" content="#f2eee6" />
     <link rel="canonical" href="https://meridien-core.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ar_EG" />
@@ -26,15 +26,10 @@
       ;(function () {
         try {
           var stored = localStorage.getItem('meridien-site-theme')
-          var theme =
-            stored === 'light' || stored === 'dark'
-              ? stored
-              : window.matchMedia('(prefers-color-scheme: light)').matches
-                ? 'light'
-                : 'dark'
+          var theme = stored === 'dark' ? 'dark' : 'light'
           document.documentElement.classList.toggle('dark', theme === 'dark')
         } catch (e) {
-          document.documentElement.classList.add('dark')
+          document.documentElement.classList.remove('dark')
         }
       })()
     </script>
